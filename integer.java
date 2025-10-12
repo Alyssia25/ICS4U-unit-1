@@ -3,7 +3,7 @@
 // This program displays, prints out the average of the 5 integer and prints out the 5 integer 
 
 import java.util.Scanner;
-import java.util.Arrays
+import java.util.Arrays;
 
 public class integer {
     public static void main(String[] args) {
@@ -18,7 +18,7 @@ public class integer {
         for (int i = 0; i < 5; i++) {
             System.out.print("Enter number " + (i + 1) + ": ");
             numbers[i] = scanner.nextInt();
-            sum += number[i];
+            sum += numbers[i];
         }
 
         // calculate the average
@@ -27,10 +27,10 @@ public class integer {
 
         //Print out the array
         System.out.print("The number array are: ");
-        for (int i = 0; i < number.length; i++) {
-            System.out.print(number[i] + " ");
+        for (int i = 0; i < numbers.length; i++) {
+            System.out.print(numbers[i] + " ");
         }
-        System.out.println;
+        System.out.println();
 
         // close the scanner
         scanner.close();
