@@ -23,7 +23,7 @@ public class MicrowaveTimeCalculator {
 
             try {
                 int choice = scanner.nextInt();
-                scanner.nextLine();  // consume newline
+                scanner.nextLine(); // consume newline
 
                 switch (choice) {
                     case 1:
@@ -40,9 +40,14 @@ public class MicrowaveTimeCalculator {
                         break;
                     default:
                         System.out.println("Invalid choice. Please enter 1, 2, or 3.");
-                        continue;
+                        continue; // Go back to the start of the loop
                 }
-                break;
+
+                // Get quantity
+                System.out.print("Enter the quantity: ");
+                quantity = scanner.nextInt();
+                scanner.nextLine(); // consume newline
+                break; // Exit the loop
             } catch (InputMismatchException e) {
                 System.out.println("Invalid input. Please enter a valid number.");
                 scanner.nextLine(); // clear the invalid input
@@ -60,10 +65,10 @@ public class MicrowaveTimeCalculator {
         int minutes = (int) totalTimeInSecond / 60;
         int seconds = (int) totalTimeInSecond % 60;
 
-        System.out.println("\n Calculation Result");
+        System.out.println("\nCalculation Result");
         System.out.println("Item: " + selectedItem);
         System.out.println("Quantity: " + quantity);
-        System.out.println("Total heating time: " + minutes + "minutes and" + seconds + "seconds.");
+        System.out.println("Total heating time: " + minutes + " minutes and " + seconds + " seconds");
 
         scanner.close();
     }
