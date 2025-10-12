@@ -48,10 +48,11 @@ public class MicrowaveTimeCalculator {
                 scanner.nextLine(); // clear the invalid input
             }
         }
+
         double timeMultiplier = 1.0;
         if (quantity == 2) {
             timeMultiplier = 1.5;
-        } else if (quantity == 3) {
+        } else if (quantity >= 3) {
             timeMultiplier = 2.0;
         }
 
