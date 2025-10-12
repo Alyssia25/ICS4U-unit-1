@@ -19,7 +19,7 @@ int main() {
 
     // Calculate the sum and average
     double sum = std::accumulate(numbers.begin(), numbers.end(), 0.0);
-    double average = sum / static_cast<double>(numbers.size());
+    double average = sum / numbers.size();
 
     //Print the average
     std::cout << "The average of the numbers is: " << average << std::endl;
