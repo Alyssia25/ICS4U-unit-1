@@ -7,7 +7,7 @@
 #include <numeric>
 
 int main() {
-    // Creat a vector of size 5
+    // Create a vector of size 5
     std::vector<int> numbers(5);
 
     //Ask user for 5 numbers to place in the vector
